@@ -1,0 +1,162 @@
+[
+  {
+    "id": "shouzhuo-swallow",
+    "name": "兔子",
+    "type": "element",
+    "categoryId": "animals",
+    "dataFormat": "resource",
+    "dataPath": "./packages/managed-shouzhuo-swallow.buyi-resource.json",
+    "thumbnailPath": "./packages/managed-shouzhuo-swallow.png",
+    "sourceId": "pyok9g-9sv43w-1jaz5eg"
+  },
+  {
+    "id": "resource-eb655a270c9a5119",
+    "name": "燕子",
+    "type": "element",
+    "categoryId": "animals",
+    "dataFormat": "resource",
+    "dataPath": "./packages/managed-resource-eb655a270c9a5119.buyi-resource.json",
+    "thumbnailPath": "./packages/managed-resource-eb655a270c9a5119.png",
+    "sourceId": "bghcn5-23qgrr-10b2dwz"
+  },
+  {
+    "id": "resource-6b4f5e61598218fa",
+    "name": "星星1",
+    "type": "element",
+    "categoryId": "decorations",
+    "dataFormat": "resource",
+    "dataPath": "./packages/managed-resource-6b4f5e61598218fa.buyi-resource.json",
+    "thumbnailPath": "./packages/managed-resource-6b4f5e61598218fa.png",
+    "sourceId": "b7l5g9-1gklypo-bq88f8"
+  },
+  {
+    "id": "resource-0b7056f2a3d249a3",
+    "name": "格纹布番茄",
+    "type": "pattern",
+    "categoryId": "food",
+    "dataFormat": "resource",
+    "dataPath": "./packages/managed-resource-0b7056f2a3d249a3.buyi-resource.json",
+    "thumbnailPath": "./packages/managed-resource-0b7056f2a3d249a3.png",
+    "sourceId": "n3dj9x-1oq675v-8ebzs4"
+  },
+  {
+    "id": "resource-5e54fa02f25e7571",
+    "name": "格纹布奶油苹果1",
+    "type": "pattern",
+    "categoryId": "food",
+    "dataFormat": "resource",
+    "dataPath": "./packages/managed-resource-5e54fa02f25e7571.buyi-resource.json",
+    "thumbnailPath": "./packages/managed-resource-5e54fa02f25e7571.png",
+    "sourceId": "kekfwy-ssnoyq-eurwiz"
+  },
+  {
+    "id": "resource-a5464f06461e497c",
+    "name": "格纹苹果",
+    "type": "pattern",
+    "categoryId": "food",
+    "dataFormat": "resource",
+    "dataPath": "./packages/managed-resource-a5464f06461e497c.buyi-resource.json",
+    "thumbnailPath": "./packages/managed-resource-a5464f06461e497c.png",
+    "sourceId": "1u8uw5c-1fyu8t4-1wkcxo7"
+  },
+  {
+    "id": "resource-671f165de2d6e673",
+    "name": "奶油苹果1",
+    "type": "pattern",
+    "categoryId": "food",
+    "dataFormat": "resource",
+    "dataPath": "./packages/managed-resource-671f165de2d6e673.buyi-resource.json",
+    "thumbnailPath": "./packages/managed-resource-671f165de2d6e673.png",
+    "sourceId": "1tlyu4m-1dnovsv-4njxmc"
+  },
+  {
+    "id": "resource-6303f001571fa918",
+    "name": "红色格纹番茄",
+    "type": "pattern",
+    "categoryId": "food",
+    "dataFormat": "resource",
+    "dataPath": "./packages/managed-resource-6303f001571fa918.buyi-resource.json",
+    "thumbnailPath": "./packages/managed-resource-6303f001571fa918.png",
+    "sourceId": "uwjhls-18jc82n-1s66bxr"
+  },
+  {
+    "id": "resource-2d0aa8a2dd4adb2b",
+    "name": "苹果动物组合",
+    "type": "pattern",
+    "categoryId": "animals",
+    "dataFormat": "resource",
+    "dataPath": "./packages/managed-resource-2d0aa8a2dd4adb2b.buyi-resource.json",
+    "thumbnailPath": "./packages/managed-resource-2d0aa8a2dd4adb2b.png",
+    "sourceId": "u8erkj-hi8b0l-1obytrj"
+  },
+  {
+    "id": "resource-f791540b4a28c651",
+    "name": "3个苹果",
+    "type": "pattern",
+    "categoryId": "food",
+    "dataFormat": "resource",
+    "dataPath": "./packages/managed-resource-f791540b4a28c651.buyi-resource.json",
+    "thumbnailPath": "./packages/managed-resource-f791540b4a28c651.png",
+    "sourceId": "qk7jt7-13gndtx-11wmgiq"
+  },
+  {
+    "id": "resource-f6414dc51e74abd3",
+    "name": "双马",
+    "type": "pattern",
+    "categoryId": "animals",
+    "dataFormat": "resource",
+    "dataPath": "./packages/managed-resource-f6414dc51e74abd3.buyi-resource.json",
+    "thumbnailPath": "./packages/managed-resource-f6414dc51e74abd3.png",
+    "sourceId": "e2d8na-mqsbs2-ftvaux"
+  },
+  {
+    "id": "resource-4db69b53cea192b9",
+    "name": "月亮",
+    "type": "element",
+    "categoryId": "basic",
+    "dataFormat": "resource",
+    "dataPath": "./packages/managed-resource-4db69b53cea192b9.buyi-resource.json",
+    "thumbnailPath": "./packages/managed-resource-4db69b53cea192b9.png",
+    "sourceId": "qjip6k-u4z479-2m0zxh"
+  },
+  {
+    "id": "resource-f40f0b333e5712d5",
+    "name": "蝴蝶2",
+    "type": "element",
+    "categoryId": "basic",
+    "dataFormat": "resource",
+    "dataPath": "./packages/managed-resource-f40f0b333e5712d5.buyi-resource.json",
+    "thumbnailPath": "./packages/managed-resource-f40f0b333e5712d5.png",
+    "sourceId": "1v4kq3n-1lfd6t1-g5lhyy"
+  },
+  {
+    "id": "resource-0629699b828da925",
+    "name": "蝴蝶1",
+    "type": "element",
+    "categoryId": "basic",
+    "dataFormat": "resource",
+    "dataPath": "./packages/managed-resource-0629699b828da925.buyi-resource.json",
+    "thumbnailPath": "./packages/managed-resource-0629699b828da925.png",
+    "sourceId": "67y6hv-1s6x4ln-tm5pss"
+  },
+  {
+    "id": "resource-361d1418ccb313d4",
+    "name": "花瓣1",
+    "type": "element",
+    "categoryId": "basic",
+    "dataFormat": "resource",
+    "dataPath": "./packages/managed-resource-361d1418ccb313d4.buyi-resource.json",
+    "thumbnailPath": "./packages/managed-resource-361d1418ccb313d4.png",
+    "sourceId": "1qbvsvt-tvfb4v-1r7qjeo"
+  },
+  {
+    "id": "resource-5eacc07570e0a689",
+    "name": "蝴蝶3",
+    "type": "pattern",
+    "categoryId": "animals",
+    "dataFormat": "resource",
+    "dataPath": "./packages/managed-resource-5eacc07570e0a689.buyi-resource.json",
+    "thumbnailPath": "./packages/managed-resource-5eacc07570e0a689.png",
+    "sourceId": "siqs0d-i3ss0k-181rlgc"
+  }
+]

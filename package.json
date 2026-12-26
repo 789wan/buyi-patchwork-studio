@@ -1,0 +1,37 @@
+{
+  "name": "patchwork-studio",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "npm run typecheck && vite build",
+    "preview": "vite preview",
+    "pack:free": "node scripts/release.mjs free",
+    "pack:pro": "node scripts/release.mjs pro",
+    "pack:both": "node scripts/release.mjs both",
+    "build:xhs": "npm run typecheck && node scripts/build-xhs.mjs",
+    "build:offline": "npm run build && node scripts/build-offline.mjs",
+    "resources": "node scripts/resource-manager/server.mjs --open"
+  },
+  "dependencies": {
+    "clipper-lib": "6.4.2",
+    "core-js": "3.45.1",
+    "fabric": "7.4.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "resize-observer-polyfill": "1.5.1"
+  },
+  "devDependencies": {
+    "@types/clipper-lib": "6.4.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "fflate": "0.8.2",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.0"
+  }
+}

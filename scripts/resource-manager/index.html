@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>布间 · 原创资源入库</title><link rel="stylesheet" href="/scripts/resource-manager/style.css"></head>
+<body><main>
+<header><div><p class="eyebrow">布间 · 作者工作台</p><h1>把原创，放进灵感。</h1><p class="intro">选好你的资源包，确认名称与分类，生成所有用户都能使用的新版应用。</p></div><button id="close" class="subtle">关闭工具</button></header>
+<div class="overview"><span class="dot"></span><span id="library">正在读取资源库…</span><span class="local">仅在本机运行</span></div>
+<section class="picker"><div class="step">01</div><div class="picker-content"><h2>选择原创资源包</h2><p>使用设计师工作台导出的 .buyi-resource.json，可一次选择多个。</p><label class="button" for="files">选择资源包</label><input id="files" type="file" accept=".json" multiple><p class="hint">每批最多 20 个，总量不超过 60 MB。布料、针法和可编辑图层会一起保留。</p></div></section>
+<section id="review" hidden><div class="section-heading"><div class="step">02</div><div><h2>确认放到哪里</h2><p>相同来源会识别为更新；也可以改名后另存一份。</p></div></div><div id="cards"></div></section>
+<div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+<section class="publish"><div><h2>更新你的应用</h2><p>自动备份、校验、打包，同时更新普通版和设计师版。</p></div><button id="publish" class="button primary" disabled>更新应用</button></section>
+<section id="progress" class="progress" aria-live="polite" hidden><p id="stage">准备更新…</p><details><summary>查看运行记录</summary><pre id="log"></pre></details></section>
+<section id="result" class="result" hidden><p class="eyebrow">已完成</p><h2>新资源已经在灵感里了。</h2><div id="result-list"></div><p id="application-path" class="path"></p><div class="actions"><button id="open" class="button primary">打开新版应用</button><button id="folder" class="button">打开项目文件夹</button></div><p class="hint">自己打开新版即可使用。分享给用户时发送新版 HTML；网站由 IT 用新版 dist 更新，旧文件不会自动更新。</p><details><summary>备份位置</summary><p id="backup-path" class="path"></p></details></section>
+<section class="editions" id="editions">
+  <p class="eyebrow">布间 · 小红书发行</p>
+  <h2>选择免费内容，生成发行包</h2>
+  <p>勾选的资源同时提供给 Free 和 Pro。未勾选和新入库资源的可编辑内容只进入 Pro；Free 会显示高级内容的名称与封面，点击查看权益。字母 A–Z 两版都有，单独计数。</p>
+  <div class="edition-actions"><button class="button" id="ed-reload">重新读取资源库</button><span id="ed-count"></span></div>
+  <fieldset id="ed-form" disabled>
+    <div id="ed-fields"></div>
+    <details><summary>新增或替换布料</summary>
+      <p>先保存选品再换布料。保留原编号的替换会沿用原分级，新布料默认只进 Pro。</p>
+      <div class="edition-actions"><select id="ed-replace" aria-label="替换布料"></select>
+      <label class="button" for="ed-fabric">选择布料图片</label><input id="ed-fabric" type="file" accept="image/png,image/jpeg,image/webp" hidden></div>
+    </details>
+    <div class="edition-actions">
+      <button class="button" data-pack="">仅保存配置</button>
+      <button class="button" id="ed-local">重建本地版与设计师版</button>
+      <button class="button" data-pack="free">仅打包 Free</button>
+      <button class="button" data-pack="pro">仅打包 Pro</button>
+      <button class="button primary" data-pack="both">两版一起打包</button>
+    </div>
+  </fieldset>
+  <p class="hint">只在本机生成 ZIP，绝不自动上传。单独打包 Pro 只保存 Pro 版本信息；要同步 Free 中的高级封面与权益数量，请打包两版。换选请先保存配置。</p>
+  <pre role="status" id="ed-status"></pre>
+</section>
+<footer><span id="project-path"></span><p>本工具整理正式灵感资源；设计师本地库和画布中的作品保持独立。</p></footer>
+</main><dialog id="confirm"><h2>确认更新应用</h2><p>下面的资源会加入正式灵感库。更新已有条目时会先备份原文件。</p><ul id="confirm-list"></ul><div class="actions"><button id="cancel" class="button">返回检查</button><button id="confirm-publish" class="button primary">确认更新应用</button></div></dialog>
+<script type="module" src="/scripts/resource-manager/ui.js"></script></body></html>

@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>布间 · 渲染验证台</title>
+<style>
+  body { margin: 32px auto; padding: 0 20px; max-width: 1000px; font: 15px system-ui; background: #f8f5ee; color: #242b20; }
+  canvas { width: 100%; border: 1px solid #d9cebd; margin: 18px 0; }
+  label { margin-right: 18px; display: inline-flex; gap: 7px; align-items: center; }
+  pre { white-space: pre-wrap; }
+</style>
+<h1>布纹与针迹验证台</h1>
+<div id="controls"></div>
+<canvas id="sample" width="900" height="360"></canvas>
+<pre id="results" aria-live="polite"></pre>
+<script type="module" src="./render.ts"></script>
+</html>

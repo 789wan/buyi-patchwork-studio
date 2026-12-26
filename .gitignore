@@ -1,0 +1,25 @@
+node_modules/
+dist/
+dist-xhs/
+dist-free/
+dist-pro/
+releases/
+.resource-tool/
+.resource-backups/
+/patchwork-studio.html
+/designer-studio.html
+*.log
+*.tmp
+*.tsbuildinfo
+*.baiduyun.uploading.cfg
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+coverage/
+playwright-report/
+test-results/
+
+# Local source-package preparation notes
+/源码整理说明.md

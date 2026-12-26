@@ -1,0 +1,68 @@
+{
+  "free": {
+    "version": "0.5.1",
+    "appId": "",
+    "notes": "新增高级内容预览、PRO功能提示与高级版权益介绍"
+  },
+  "pro": {
+    "version": "0.5.1",
+    "appId": "",
+    "notes": "完整素材与创作功能，配合新版免费版升级引导"
+  },
+  "upgrade": false,
+  "elements": [
+    "tomato",
+    "leaf",
+    "blossom",
+    "ring",
+    "calyx",
+    "vine",
+    "shouzhuo-swallow",
+    "resource-6b4f5e61598218fa",
+    "buyi-moon",
+    "buyi-cloud",
+    "buyi-kite",
+    "buyi-pennant",
+    "buyi-bow",
+    "buyi-tulip",
+    "buyi-sprout",
+    "buyi-pine",
+    "buyi-mushroom",
+    "buyi-pear",
+    "buyi-lemon",
+    "buyi-bread",
+    "buyi-fish",
+    "buyi-cat",
+    "buyi-bird",
+    "buyi-whale",
+    "buyi-house",
+    "buyi-mitten",
+    "buyi-dress",
+    "buyi-vase",
+    "buyi-bell",
+    "buyi-heart"
+  ],
+  "patterns": [
+    "resource-0b7056f2a3d249a3",
+    "resource-a5464f06461e497c",
+    "resource-6303f001571fa918"
+  ],
+  "stitches": [
+    "running",
+    "back"
+  ],
+  "textiles": [
+    "linen",
+    "brick",
+    "sage",
+    "gold",
+    "blue",
+    "olive",
+    "cream",
+    "burlap-light",
+    "check-green",
+    "check-light-blue",
+    "check-beige",
+    "check-red"
+  ]
+}
